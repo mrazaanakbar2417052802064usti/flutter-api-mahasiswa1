@@ -1,0 +1,170 @@
+[
+  {
+    "id": 2417052802064,
+    "nama": "M. Razaan Akbar",
+    "prodi": "Teknik Informatika",
+    "semester": 4,
+    "email": "m.razaanakbar@kampus.ac.id",
+    "telepon": "081234567800"
+  },
+  {
+    "id": 221001,
+    "nama": "Ahmad Fauzi",
+    "prodi": "Teknik Informatika",
+    "semester": 6,
+    "email": "ahmadfauzi@kampus.ac.id",
+    "telepon": "081234567801"
+  },
+  {
+    "id": 221002,
+    "nama": "Siti Aisyah",
+    "prodi": "Sistem Informasi",
+    "semester": 4,
+    "email": "sitiaisyah@kampus.ac.id",
+    "telepon": "081234567802"
+  },
+  {
+    "id": 221003,
+    "nama": "Budi Santoso",
+    "prodi": "Teknik Informatika",
+    "semester": 8,
+    "email": "budisantoso@kampus.ac.id",
+    "telepon": "081234567803"
+  },
+  {
+    "id": 221004,
+    "nama": "Rina Amelia",
+    "prodi": "Sistem Informasi",
+    "semester": 2,
+    "email": "rinaamelia@kampus.ac.id",
+    "telepon": "081234567804"
+  },
+  {
+    "id": 221005,
+    "nama": "Dedi Kurniawan",
+    "prodi": "Teknik Komputer",
+    "semester": 6,
+    "email": "dedikurniawan@kampus.ac.id",
+    "telepon": "081234567805"
+  },
+  {
+    "id": 221006,
+    "nama": "Maya Putri",
+    "prodi": "Teknik Informatika",
+    "semester": 4,
+    "email": "mayaputri@kampus.ac.id",
+    "telepon": "081234567806"
+  },
+  {
+    "id": 221007,
+    "nama": "Andi Saputra",
+    "prodi": "Sistem Informasi",
+    "semester": 8,
+    "email": "andisaputra@kampus.ac.id",
+    "telepon": "081234567807"
+  },
+  {
+    "id": 221008,
+    "nama": "Nabila Zahra",
+    "prodi": "Teknik Informatika",
+    "semester": 2,
+    "email": "nabilazahra@kampus.ac.id",
+    "telepon": "081234567808"
+  },
+  {
+    "id": 221009,
+    "nama": "Fajar Ramadhan",
+    "prodi": "Sistem Informasi",
+    "semester": 6,
+    "email": "fajar@kampus.ac.id",
+    "telepon": "081234567809"
+  },
+  {
+    "id": 221010,
+    "nama": "Nurul Hidayah",
+    "prodi": "Teknik Informatika",
+    "semester": 4,
+    "email": "nurul@kampus.ac.id",
+    "telepon": "081234567810"
+  },
+  {
+    "id": 221011,
+    "nama": "Rizky Pratama",
+    "prodi": "Teknik Komputer",
+    "semester": 8,
+    "email": "rizky@kampus.ac.id",
+    "telepon": "081234567811"
+  },
+  {
+    "id": 221012,
+    "nama": "Anisa Maharani",
+    "prodi": "Sistem Informasi",
+    "semester": 2,
+    "email": "anisa@kampus.ac.id",
+    "telepon": "081234567812"
+  },
+  {
+    "id": 221013,
+    "nama": "Muhammad Ilham",
+    "prodi": "Teknik Informatika",
+    "semester": 6,
+    "email": "ilham@kampus.ac.id",
+    "telepon": "081234567813"
+  },
+  {
+    "id": 221014,
+    "nama": "Citra Lestari",
+    "prodi": "Sistem Informasi",
+    "semester": 4,
+    "email": "citra@kampus.ac.id",
+    "telepon": "081234567814"
+  },
+  {
+    "id": 221015,
+    "nama": "Yoga Prakoso",
+    "prodi": "Teknik Komputer",
+    "semester": 8,
+    "email": "yoga@kampus.ac.id",
+    "telepon": "081234567815"
+  },
+  {
+    "id": 221016,
+    "nama": "Putri Amelia",
+    "prodi": "Teknik Informatika",
+    "semester": 2,
+    "email": "putri@kampus.ac.id",
+    "telepon": "081234567816"
+  },
+  {
+    "id": 221017,
+    "nama": "Hendra Wijaya",
+    "prodi": "Sistem Informasi",
+    "semester": 6,
+    "email": "hendra@kampus.ac.id",
+    "telepon": "081234567817"
+  },
+  {
+    "id": 221018,
+    "nama": "Dinda Ayu",
+    "prodi": "Teknik Informatika",
+    "semester": 4,
+    "email": "dinda@kampus.ac.id",
+    "telepon": "081234567818"
+  },
+  {
+    "id": 221019,
+    "nama": "Aldi Firmansyah",
+    "prodi": "Teknik Komputer",
+    "semester": 2,
+    "email": "aldi@kampus.ac.id",
+    "telepon": "081234567819"
+  },
+  {
+    "id": 221020,
+    "nama": "Salsa Billa",
+    "prodi": "Sistem Informasi",
+    "semester": 8,
+    "email": "salsa@kampus.ac.id",
+    "telepon": "081234567820"
+  }
+]
